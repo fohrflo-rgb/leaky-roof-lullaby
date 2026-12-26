@@ -1,0 +1,3 @@
+// The cover picture, 1920 x 1080: node tools/cover.mjs <url> <out.jpg>
+import { createRequire } from "node:module"; const { chromium } = createRequire(import.meta.url)(process.env.PW), [url, out] = process.argv.slice(2), b = await chromium.launch({ executablePath: process.env.CHROME, args: "--use-angle=vulkan --enable-features=Vulkan --ignore-gpu-blocklist".split(" ") }), p = await b.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1.5 });
+await p.goto(url); await p.addStyleTag({ content: "#begin,#title .small{display:none!important}#title{padding-bottom:3.6rem!important}#title p{font-size:1.35em}" }); await p.waitForTimeout(2500); await p.screenshot({ path: out, type: "jpeg", quality: 92 }); await b.close();

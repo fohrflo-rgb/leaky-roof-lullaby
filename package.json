@@ -1,0 +1,22 @@
+{
+ "name": "leaky-roof-lullaby",
+ "private": true,
+ "version": "0.1.0",
+ "type": "module",
+ "license": "MIT",
+ "description": "Catch the rain in pots and jars until the attic plays a lullaby.",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview",
+  "test": "node --test test/*.test.mjs"
+ },
+ "dependencies": {
+  "@fontsource-variable/literata": "^5.3.1",
+  "@fontsource/caveat": "^5.3.1",
+  "three": "^0.188.0"
+ },
+ "devDependencies": {
+  "vite": "^8.4.6"
+ }
+}

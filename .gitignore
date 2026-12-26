@@ -1,0 +1,5 @@
+node_modules
+dist/
+dist-*/
+media/out/
+media/voice-lines.json
